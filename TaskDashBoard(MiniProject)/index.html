@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+         <header class="header">My Dashboard</header>
+        <div class="aside">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#task">Task</a></li>
+                <li><a href="#progress">Progress</a></li>
+                <li><a href="#calender">Calender</a></li>
+                <li><a href="#settings">Settings</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+
+            <div class="logout">
+        <a href="#logout">Logout</a>
+    </div>
+        </div>
+
+        <div class="main-content">
+ 
+        <div class="card-container">
+         <div class="card">
+            <h2>Total Tasks</h2>
+            <p id="totalTasks">25</p>
+         </div>
+
+         <div class="card">
+            <h2>In Progress</h2>
+            <p id="progressTasks">8</p>
+         </div>
+
+         <div class="card">
+            <h2>Completed</h2>
+            <p id="completedTasks">17</p>
+         </div>
+         </div>
+
+         <h2 class="task">Recent Task</h2>
+         <table>
+                <tbody id="taskTable"></tbody>
+            
+         </table>
+
+         <div class="bottom-container">
+
+    <!-- Progress Overview -->
+    <div class="bottom-card">
+        <h2>Progress Overview</h2>
+
+        <div class="progress-text">
+            <span>Overall Progress</span>
+            <span>68%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+
+        <p>Completed: 17</p>
+        <p>Remaining: 8</p>
+    </div>
+
+
+    <!-- Upcoming Tasks -->
+    <div class="bottom-card">
+        <h2>Upcoming Tasks</h2>
+
+        <div class="task-item">
+            <span>Design Homepage</span>
+            <small>Due: June 15</small>
+        </div>
+
+        <div class="task-item">
+            <span>Create Database Schema</span>
+            <small>Due: June 20</small>
+        </div>
+
+        <div class="task-item">
+            <span>Testing</span>
+            <small>Due: June 25</small>
+        </div>
+    </div>
+
+</div>
+         </div>
+        </div>
+        <script src="script.js"></script>
+</body>
+</html>
